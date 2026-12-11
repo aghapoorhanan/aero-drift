@@ -1,0 +1,25 @@
+@property --bg{syntax:"<color>";inherits:true;initial-value:#1b1411}
+@property --rail{syntax:"<color>";inherits:true;initial-value:#191511}
+@property --highlight{syntax:"<color>";inherits:true;initial-value:#79452f}
+@property --ambient{syntax:"<color>";inherits:true;initial-value:#f8966c}
+@property --text{syntax:"<color>";inherits:true;initial-value:#fff4eb}
+@property --muted{syntax:"<color>";inherits:true;initial-value:#c9b8ad}
+@property --accent{syntax:"<color>";inherits:true;initial-value:#f69a70}
+@property --line{syntax:"<color>";inherits:true;initial-value:#ffffff2b}
+@property --grid{syntax:"<color>";inherits:true;initial-value:#ffffff12}
+@property --shadow{syntax:"<color>";inherits:true;initial-value:#080403bc}
+@property --shoe-shadow{syntax:"<color>";inherits:true;initial-value:#0d07048c}
+@property --icon{syntax:"<color>";inherits:true;initial-value:#efbba1}
+@property --gold{syntax:"<color>";inherits:true;initial-value:#ffcf82}
+@property --gold-edge{syntax:"<color>";inherits:true;initial-value:#d9aa6466}
+@property --thumb{syntax:"<color>";inherits:true;initial-value:#432d25}
+@property --active{syntax:"<color>";inherits:true;initial-value:#734834}
+@property --button{syntax:"<color>";inherits:true;initial-value:#291e19}
+@property --button-text{syntax:"<color>";inherits:true;initial-value:#1c130e}
+@property --progress-bg{syntax:"<color>";inherits:true;initial-value:#66483c}
+@property --progress-color{syntax:"<color>";inherits:true;initial-value:#f69a70}
+@property --hex-edge{syntax:"<color>";inherits:true;initial-value:#dfaf9566}
+@property --surface{syntax:"<color>";inherits:true;initial-value:#261c17}
+@property --model-color{syntax:"<color>";inherits:true;initial-value:#ec8961}
+body{background:var(--bg);color:var(--text)}
+body.theme-ready{transition:--bg var(--theme-time) var(--ease),--rail var(--theme-time) var(--ease),--highlight var(--theme-time) var(--ease),--ambient var(--theme-time) var(--ease),--text var(--theme-time) var(--ease),--muted var(--theme-time) var(--ease),--accent var(--theme-time) var(--ease),--line var(--theme-time) var(--ease),--grid var(--theme-time) var(--ease),--shadow var(--theme-time) var(--ease),--shoe-shadow var(--theme-time) var(--ease),--icon var(--theme-time) var(--ease),--gold var(--theme-time) var(--ease),--gold-edge var(--theme-time) var(--ease),--thumb var(--theme-time) var(--ease),--active var(--theme-time) var(--ease),--button var(--theme-time) var(--ease),--button-text var(--theme-time) var(--ease),--progress-bg var(--theme-time) var(--ease),--progress-color var(--theme-time) var(--ease),--hex-edge var(--theme-time) var(--ease),--surface var(--theme-time) var(--ease),--model-color var(--theme-time) var(--ease)}
